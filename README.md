@@ -1,6 +1,6 @@
-<img width="250" height="250" alt="pixil-frame-0(1)" src="https://github.com/user-attachments/assets/8d292a33-1675-48a3-8e94-43ec1efd6c37" />
-## C++scope - C++ Audio Oscilloscope & Vectorscope (Linux / SDL2)
 
+## C++scope - C++ Audio Oscilloscope & Vectorscope (Linux / SDL2)
+<img width="250" height="250" alt="pixil-frame-0(1)" src="https://github.com/user-attachments/assets/8d292a33-1675-48a3-8e94-43ec1efd6c37" />
 A lightweight, real-time audio oscilloscope and vectorscope application written in **C++** using **SDL2** for graphics and **miniaudio** for audio decoding and playback. It simulates a classic analog cathode-ray tube (CRT) display with adjustable phosphor persistence glow.
 
 ---
