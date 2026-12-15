@@ -26,7 +26,7 @@ sudo apt install build-essential libsdl2-dev
 
 ## Compile
 Compile with command
-g++ main.cpp -o cpposcope -lSDL2 -lpthread -ldl -lm
+g++ main.cpp -o c++oscope -lSDL2 -lpthread -ldl -lm
 
 ---
 
